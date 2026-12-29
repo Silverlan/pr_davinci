@@ -3,7 +3,7 @@
 
 include("/pfm/core/events.lua")
 
-locale.load("davinci.txt")
+locale.load("davinci")
 
 console.register_variable(
 	"pfm_davinci_resolve_executable_path",
